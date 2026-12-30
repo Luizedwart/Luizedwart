@@ -1,16 +1,57 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Luiz Edwart — Software Development, Business Automation and UX/UI Design" width="100%" />
+</p>
 
-<!--
-**Luizedwart/Luizedwart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="right"><strong>English</strong> · <a href="README.pt-BR.md">Português</a></p>
 
-Here are some ideas to get you started:
+# Luiz Edwart
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Software Development · Business Automation · UX/UI Design**
+
+I design and build digital products that help businesses organise their operations, manage customer relationships and simplify repetitive work.
+
+My background in design shapes how I approach software: from understanding the business process to building interfaces people can use in their daily work.
+
+Based in Brazil, currently working remotely with Portugal.
+
+## What I work on
+
+**Custom business software**
+Internal platforms, management systems and operational dashboards built around how a team actually works.
+
+**Business automation**
+Workflows that simplify repetitive tasks, organise commercial processes and make follow-up visible.
+
+**UX/UI design**
+Interfaces and prototypes designed around real user needs, from first structure to final detail.
+
+**Artificial intelligence**
+Practical applications of AI in research, information organisation and business workflows, always with human review where decisions matter.
+
+## Selected work
+
+### Primeiro Contacto
+
+A custom management platform developed for a real estate team in Portugal.
+
+The platform covers lead management and assignment, individual agent activity, role-based access, pending tasks, weekly reporting and operational dashboards. My work involves gathering requirements, designing the interface, implementing workflows and improving the product based on feedback from the people using it.
+
+*Private client project. Source code and customer data are confidential.*
+
+### Balanço
+
+A product design case study exploring financial information, visual hierarchy and personal finance management interfaces.
+
+### AI-assisted prospecting
+
+A workflow for researching companies, organising commercial opportunities, validating information and preparing personalised outreach for human review.
+
+## How I work
+
+Understand the process. Identify the requirements. Design the experience. Build the solution. Test with real use and improve.
+
+## Contact
+
+Available for remote projects, partnerships and professional opportunities involving software development, automation and product design.
+
+[LinkedIn](https://www.linkedin.com/in/luiz-eduardo-79762b3aa/) · [Portfolio](https://luiz-edwart-ux-ui.swoonyarmadillo4.chatgpt.site/) · [Instagram](https://www.instagram.com/luizedwart_/)
