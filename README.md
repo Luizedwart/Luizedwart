@@ -30,6 +30,10 @@ Practical applications of AI in research, information organisation and business 
 
 ## Selected work
 
+### [Orça — Budget Manager](https://github.com/Luizedwart/orca-budget-manager)
+
+A browser-based quoting dashboard for small renovation companies in Portugal, built with HTML, CSS and vanilla JavaScript. It tracks which estimates have stalled, the next action and who owns it, with approval rate, overdue actions, agenda, client and team views, search and CSV export. Independent prototype with fictional data, documented decisions and logic tests.
+
 ### Primeiro Contacto
 
 A custom management platform developed for a real estate team in Portugal.
@@ -54,4 +58,4 @@ Understand the process. Identify the requirements. Design the experience. Build 
 
 Available for remote projects, partnerships and professional opportunities involving software development, automation and product design.
 
-[LinkedIn](https://www.linkedin.com/in/luiz-eduardo-79762b3aa/) · [Portfolio](https://luiz-edwart-ux-ui.swoonyarmadillo4.chatgpt.site/) · [Instagram](https://www.instagram.com/luizedwart_/)
+[LinkedIn](https://www.linkedin.com/in/luizedwart/) · [Portfolio](https://luiz-edwart-ux-ui.swoonyarmadillo4.chatgpt.site/) · [Instagram](https://www.instagram.com/luizedwart_/)

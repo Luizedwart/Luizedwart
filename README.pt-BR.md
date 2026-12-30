@@ -30,6 +30,10 @@ Aplicações práticas de IA em pesquisa, organização de informação e fluxos
 
 ## Trabalho selecionado
 
+### [Orça — Gestão de Orçamentos](https://github.com/Luizedwart/orca-budget-manager)
+
+Dashboard de orçamentos no navegador para pequenas empresas de remodelação em Portugal, construído com HTML, CSS e JavaScript puro. Mostra quais propostas estão paradas, qual é a próxima ação e quem é responsável, com taxa de aprovação, ações em atraso, agenda, vistas por cliente e equipa, pesquisa e exportação CSV. Protótipo independente com dados fictícios, decisões documentadas e testes de lógica.
+
 ### Primeiro Contacto
 
 Plataforma de gestão personalizada desenvolvida para uma equipa imobiliária em Portugal.
@@ -54,4 +58,4 @@ Compreender o processo. Identificar os requisitos. Desenhar a experiência. Cons
 
 Disponível para projetos remotos, parcerias e oportunidades profissionais em desenvolvimento de software, automação e design de produto.
 
-[LinkedIn](https://www.linkedin.com/in/luiz-eduardo-79762b3aa/) · [Portfólio](https://luiz-edwart-ux-ui.swoonyarmadillo4.chatgpt.site/) · [Instagram](https://www.instagram.com/luizedwart_/)
+[LinkedIn](https://www.linkedin.com/in/luizedwart/) · [Portfólio](https://luiz-edwart-ux-ui.swoonyarmadillo4.chatgpt.site/) · [Instagram](https://www.instagram.com/luizedwart_/)
