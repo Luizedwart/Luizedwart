@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Luiz Edwart</title>
+  <desc id="desc">Software Development, Business Automation and UX/UI Design</desc>
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111113"/>
+      <stop offset="0.55" stop-color="#09090B"/>
+      <stop offset="1" stop-color="#16161A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#FAFAFA" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FAFAFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="420" fill="url(#fade)"/>
+  <rect width="1600" height="420" fill="url(#glow)"/>
+  <g stroke="#FAFAFA" stroke-opacity="0.10" stroke-width="1">
+    <path d="M0 105 H1600 M0 210 H1600 M0 315 H1600"/>
+    <path d="M1067 0 V420 M1333 0 V420"/>
+  </g>
+  <g fill="none" stroke="#E4E4E7" stroke-opacity="0.55" stroke-width="1.5">
+    <rect x="1130" y="92" width="300" height="190" rx="14"/>
+    <path d="M1130 140 H1430" stroke-opacity="0.35"/>
+    <circle cx="1162" cy="116" r="5" fill="#E4E4E7" stroke="none" fill-opacity="0.8"/>
+    <circle cx="1186" cy="116" r="5" fill="#A1A1AA" stroke="none" fill-opacity="0.7"/>
+    <circle cx="1210" cy="116" r="5" fill="#52525B" stroke="none" fill-opacity="0.8"/>
+    <path d="M1168 184 H1360 M1168 216 H1304 M1168 248 H1332" stroke-opacity="0.45"/>
+    <path d="M1032 332 C1120 300 1180 356 1280 324 S1420 292 1504 326" stroke-opacity="0.35"/>
+    <circle cx="1032" cy="332" r="4" fill="#FAFAFA" stroke="none"/>
+    <circle cx="1280" cy="324" r="4" fill="#FAFAFA" stroke="none"/>
+    <circle cx="1504" cy="326" r="4" fill="#FAFAFA" stroke="none"/>
+  </g>
+  <text x="96" y="118" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" letter-spacing="6" fill="#A1A1AA">SOFTWARE · AUTOMATION · DESIGN</text>
+  <text x="92" y="208" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="650" letter-spacing="-1" fill="#FAFAFA">Luiz Edwart</text>
+  <text x="96" y="272" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="400" fill="#E4E4E7">Designing systems. Building digital products.</text>
+  <text x="96" y="330" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#A1A1AA">Brazil · Working remotely with Portugal</text>
+  <rect x="96" y="356" width="72" height="2" fill="#FAFAFA"/>
+</svg>
